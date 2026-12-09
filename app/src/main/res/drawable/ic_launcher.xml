@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path android:fillColor="#062B4A" android:pathData="M0,0h108v108h-108z"/>
+    <path android:fillColor="#087F91" android:pathData="M0,0h108v108h-108z"/>
+    <path android:fillColor="#06365B" android:pathData="M0,0h108v108h-108z"/>
+    <path android:fillColor="#FFFFFF" android:pathData="M17,15 Q17,11 22,10 L77,8 Q82,8 84,14 L94,78 Q95,83 89,84 L25,91 Q20,91 19,85 Z"/>
+    <path android:fillColor="#DCE8F2" android:pathData="M22,85 L89,78 L91,84 L25,94 Q20,94 20,89 Z"/>
+    <path android:fillColor="#0A5269" android:pathData="M20,19 L24,18 L31,83 L27,84 Z"/>
+    <path android:fillColor="#263B55" android:pathData="M16,24a5,5 0,1 0,10 0a5,5 0,1 0,-10 0 M17,43a5,5 0,1 0,10 0a5,5 0,1 0,-10 0 M19,62a5,5 0,1 0,10 0a5,5 0,1 0,-10 0 M21,80a5,5 0,1 0,10 0a5,5 0,1 0,-10 0"/>
+    <path android:fillColor="#F7B916" android:pathData="M55,15a13,13 0,0 0,-9 23 L48,43 L62,43 L64,38a13,13 0,0 0,-9 -23z"/>
+    <path android:fillColor="#FFF3A3" android:pathData="M55,19a9,9 0,0 0,-6 16 L51,39 L59,39 L61,35a9,9 0,0 0,-6 -16z"/>
+    <path android:fillColor="#26364A" android:pathData="M49,43h13v4h-13z M50,48h11v3h-11z"/>
+    <path android:fillColor="#12A99A" android:pathData="M36,53l3,3 6,-7 3,2 -9,11 -6,-6z M36,67l3,3 6,-7 3,2 -9,11 -6,-6z"/>
+    <path android:fillColor="#233A58" android:pathData="M51,54h25v3h-25z M51,69h22v3h-22z"/>
+    <path android:fillColor="#101A2D" android:pathData="M79,34l6,2 -15,43 -5,5 1,-8z"/>
+    <path android:fillColor="#E6A928" android:pathData="M79,34l6,2 2,-6 -6,-2z M65,79l5,1 -1,7 -4,-4z"/>
+    <path android:fillColor="#082947" android:pathData="M8,91 Q8,87 13,87h82q5,0 5,5v9q0,4 -5,4h-82q-5,0 -5,-4z"/>
+    <path android:fillColor="#F4C542" android:pathData="M9,91h90v2h-90z"/>
+    <path android:fillColor="#FFFFFF" android:pathData="M20,97h68v3h-68z"/>
+</vector>
